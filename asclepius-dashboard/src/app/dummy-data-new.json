@@ -1,0 +1,218 @@
+[
+	{
+		"medicalNo": "00-04-97-91",
+		"patient_name": "BUBUN HOERUDIN",
+		"gender": "male",
+		"age": 54,
+		"doctor_name": "DR. AGUS JANWAR, SP.AN",
+		"service_unit_code": "ANN",
+		"service_unit_name": "ANNA",
+		"room_code": "ANN101",
+		"room_name": "ANNA 101",
+		"bed": "AN101-1",
+		"vital_signs": {
+			"bp": "80/46",
+			"map": "57.33",
+			"hr": "48",
+			"rr": "59",
+			"spo2": "50"
+		},
+		"ews": false,
+		"dnr": false,
+		"alergy": false,
+		"fallrisk": false,
+		"progress_bar": [
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 10.0,
+					"infused_amount": 0.23,
+					"amount_unit": "mL",
+					"progress_percentage": 100.0
+				}
+			},
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 10.0,
+					"infused_amount": 0.23,
+					"amount_unit": "mL",
+					"progress_percentage": 100.0
+				}
+			}
+		],
+		"list_alert": [
+			{
+				"alert_text": "ALARM_UNPLACED_AC_CABLE"
+			}
+		]
+	},
+	{
+		"medicalNo": "00-04-97-91",
+		"patient_name": "BUBUN HOERUDIN  ",
+		"gender": "male",
+		"age": 54,
+		"doctor_name": "DR. AGUS JANWAR, SP.AN",
+		"service_unit_code": "ANN",
+		"service_unit_name": "ANNA",
+		"room_code": "ANN101",
+		"room_name": "ANNA 101",
+		"bed": "AN101-1",
+		"vital_signs": {
+			"bp": "80/46",
+			"map": "57.33",
+			"hr": "48",
+			"rr": "59",
+			"spo2": "50"
+		},
+		"ews": false,
+		"dnr": false,
+		"alergy": false,
+		"fallrisk": false,
+		"progress_bar": [
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 9.74,
+					"infused_amount": 0.26,
+					"amount_unit": "mL",
+					"progress_percentage": 97.4
+				}
+			},
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 9.74,
+					"infused_amount": 0.26,
+					"amount_unit": "mL",
+					"progress_percentage": 97.4
+				}
+			}
+		],
+		"list_alert": [
+			{
+				"alert_text": "ALARM_UNPLACED_AC_CABLE"
+			}
+		]
+	},
+	{
+		"medicalNo": "00-04-97-91",
+		"patient_name": "BUBUN HOERUDIN  ",
+		"gender": "male",
+		"age": 54,
+		"doctor_name": "DR. AGUS JANWAR, SP.AN",
+		"service_unit_code": "ANN",
+		"service_unit_name": "ANNA",
+		"room_code": "ANN101",
+		"room_name": "ANNA 101",
+		"bed": "AN101-1",
+		"vital_signs": {
+			"bp": "80/46",
+			"map": "57.33",
+			"hr": "48",
+			"rr": "59",
+			"spo2": "50"
+		},
+		"ews": false,
+		"dnr": false,
+		"alergy": false,
+		"fallrisk": false,
+		"progress_bar": [
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 9.72,
+					"infused_amount": 0.28,
+					"amount_unit": "mL",
+					"progress_percentage": 97.2
+				}
+			},
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 9.72,
+					"infused_amount": 0.28,
+					"amount_unit": "mL",
+					"progress_percentage": 97.2
+				}
+			}
+		],
+		"list_alert": [
+			{
+				"alert_text": "ALARM_UNPLACED_AC_CABLE"
+			}
+		]
+	},
+	{
+		"medicalNo": "00-04-97-91",
+		"patient_name": "BUBUN HOERUDIN  ",
+		"gender": "male",
+		"age": 54,
+		"doctor_name": "DR. AGUS JANWAR, SP.AN",
+		"service_unit_code": "ANN",
+		"service_unit_name": "ANNA",
+		"room_code": "ANN101",
+		"room_name": "ANNA 101",
+		"bed": "AN101-1",
+		"vital_signs": {
+			"bp": "80/46",
+			"map": "57.33",
+			"hr": "48",
+			"rr": "59",
+			"spo2": "50"
+		},
+		"ews": false,
+		"dnr": false,
+		"alergy": false,
+		"fallrisk": false,
+		"progress_bar": [
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 9.71,
+					"infused_amount": 0.29,
+					"amount_unit": "mL",
+					"progress_percentage": 97.1
+				}
+			},
+			{
+				"pump_device_serial_number": "2302010021",
+				"medicine": "Dopamine (200 mg/50 ml)",
+				"dose_rate": 7.5,
+				"dose_rate_unit": "mL",
+				"infused_progress_bar": {
+					"remaining_volume": 9.71,
+					"infused_amount": 0.29,
+					"amount_unit": "mL",
+					"progress_percentage": 97.1
+				}
+			}
+		],
+		"list_alert": [
+			{
+				"alert_text": "ALARM_UNPLACED_AC_CABLE"
+			}
+		]
+	}
+]

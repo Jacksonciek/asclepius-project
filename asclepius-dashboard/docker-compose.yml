@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  # RabbitMQ Service
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: asclepius-rabbitmq
+    ports:
+      - "5673:5672"   # AMQP protocol port
+      - "15673:15672" # Management UI port
+    environment:
+      - RABBITMQ_DEFAULT_USER=guest
+      - RABBITMQ_DEFAULT_PASS=guest
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmqctl", "status"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  # Backend Simulation Service
+  simulation-server:
+    build:
+      context: ./asclepius-simulation/src
+      dockerfile: Dockerfile
+    container_name: asclepius-simulation
+    ports:
+      - "4000:4000"
+    environment:
+      - API_PORT=4000
+      - RABBITMQ_URL=amqp://guest:guest@rabbitmq:5672
+    depends_on:
+      - rabbitmq
+    restart: unless-stopped
+
+  # Frontend Dashboard Service
+  dashboard:
+    build:
+      context: ./asclepius-dashboard
+      dockerfile: Dockerfile
+    container_name: asclepius-dashboard
+    ports:
+      - "5000:5000"  # Map container port 3000 to host port 5000
+    environment:
+      - NEXT_PUBLIC_SSE_URL=http://localhost:4000/events
+    depends_on:
+      - simulation-server
+    restart: unless-stopped
+
+volumes:
+  rabbitmq_data:

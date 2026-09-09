@@ -1,0 +1,103 @@
+//R42
+{
+   "time": "2024-09-25T13:16:51.2986896+07:00",
+   "deviceID": "P123456",
+   "bedNo": "Bed01-01",
+   "status": true,
+   "totalInfused": 50,
+   "volInfused": 50,
+   "volUnit": "mL",
+   "drugName": "PANADOL",
+   "details": {
+      "name": "Michael AMP",
+      "status": "",
+      "date": "",
+      "amount": ""
+   }
+}
+//R01
+{
+   "time": "2024-09-25T13:17:17.9213718+07:00",
+   "deviceID": "P123456",
+   "bedNo": "Bed01-01",
+   "status": true,
+   "totalInfused": 50,
+   "volInfused": 50,
+   "volUnit": "mL",
+   "drugName": "PANADOL",
+   "details": {
+      "name": "Michael AMP",
+      "status": "",
+      "date": "",
+      "amount": ""
+   }
+}
+
+//R40
+{
+   "eventType": "ORU^R40^ORU_R40",
+   "time": "2024-09-27T11:33:36.1416355+07:00",
+   "deviceID": "P19371",
+   "medicalNo": "00-01-02-08",
+   "physicianName": "DRG. MICHAEL MALVIN WITARSA",
+   "bedNo": "YS03-1",
+   "status": false,
+   "totalInfused": 0.0,
+   "volInfused": 0.0,
+   "volUnit": "",
+   "drugName": "",
+   "alertText": "Syringe Near Empty",
+   "details": {
+      "name": "MICHAEL AD",
+      "gender": "0003^M",
+      "status": "",
+      "date": "",
+      "amount": ""
+   }
+}
+
+//R42
+{
+   "eventType": "ORU^R42^ORU_R01",
+   "time": "2024-09-27T11:37:20.4189615+07:00",
+   "deviceID": "P19371",
+   "medicalNo": "00-01-02-08",
+   "physicianName": "DRG. MICHAEL MALVIN WITARSA",
+   "bedNo": "YS03-1",
+   "status": true,
+   "totalInfused": 100.0,
+   "volInfused": 45.83,
+   "volUnit": "mL",
+   "drugName": "FENTANYL",
+   "alertText": "",
+   "details": {
+      "name": "MICHAEL AD",
+      "gender": "0003^M",
+      "status": "",
+      "date": "",
+      "amount": ""
+   }
+}
+
+//R01
+{
+   "eventType": "ORU^R01^ORU_R01",
+   "time": "2024-09-27T11:37:30.5808268+07:00",
+   "deviceID": "P19371",
+   "medicalNo": "00-01-02-08",
+   "physicianName": "DRG. MICHAEL MALVIN WITARSA",
+   "bedNo": "YS03-1",
+   "status": false,
+   "totalInfused": 100.0,
+   "volInfused": 46.32,
+   "volUnit": "mL",
+   "drugName": "FENTANYL",
+   "alertText": "",
+   "details": {
+      "name": "MICHAEL AD",
+      "gender": "0003^M",
+      "status": "",
+      "date": "",
+      "amount": ""
+   }
+}

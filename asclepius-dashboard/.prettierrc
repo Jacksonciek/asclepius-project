@@ -1,0 +1,9 @@
+{
+   "tabWidth": 3,
+   "printWidth": 120,
+   "trailingComma": "none",
+   "arrowParens": "avoid",
+   "semi": true,
+   "endOfLine": "auto",
+   "singleQuote": true
+}

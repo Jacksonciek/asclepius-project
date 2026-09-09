@@ -1,0 +1,106 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="QX8Ea7AE28t_RoGxRz00">
+        <mxGraphModel dx="766" dy="488" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-21" value="Consumer&lt;div&gt;Service&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="360" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="vPWifO2nohYB73ZOBF65-1" target="p_Rixp1IlAnWbd5VUr6E-18" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="vPWifO2nohYB73ZOBF65-1" target="p_Rixp1IlAnWbd5VUr6E-22" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="vPWifO2nohYB73ZOBF65-1" target="p_Rixp1IlAnWbd5VUr6E-21" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-1" value="RabbitMQ&lt;div&gt;Service&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="250" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="vPWifO2nohYB73ZOBF65-2" target="vPWifO2nohYB73ZOBF65-1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-2" value="Broker" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="40" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-4" value="Dashboard A&lt;div&gt;bed1, bed2&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="480" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-37" value="&lt;div&gt;Device name: &lt;b&gt;terumo&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Exchange type: &lt;b&gt;Topic&lt;/b&gt;&lt;div&gt;Exchange name: &lt;b&gt;terumo.dashboard&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Queues:&lt;/div&gt;&lt;div&gt;- &lt;b&gt;terumo.dashboard.A&lt;/b&gt;&lt;/div&gt;&lt;div&gt;- &lt;b&gt;terumo.dashboard.B&lt;/b&gt;&lt;/div&gt;&lt;div&gt;- &lt;b&gt;terumo.dashboard.C&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Routing keys:&lt;/div&gt;&lt;div&gt;- &lt;b&gt;dashboard.A.&lt;/b&gt;#&lt;/div&gt;&lt;div&gt;- &lt;b&gt;dashboard.B.&lt;/b&gt;#&lt;/div&gt;&lt;div&gt;- &lt;b&gt;dashboard.C.&lt;/b&gt;#&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;spacingLeft=8;strokeColor=default;fillColor=default;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="600" width="250" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-38" value="Dashboard B&lt;div&gt;bed3, bed4, bed5&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="480" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-39" value="Dashboard C&lt;div&gt;bed6, bed7&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="480" y="480" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-43" value="&lt;div&gt;NextJS&lt;/div&gt;" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;spacingLeft=4;spacingRight=4;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="530" width="40" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-46" value="&lt;div&gt;Listen to queue:&lt;/div&gt;&lt;b&gt;dashboard.B.#&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="320" width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-58" value="&lt;div&gt;&lt;b style=&quot;&quot;&gt;Instructions&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;u&gt;&lt;b&gt;Setup before publish&lt;/b&gt;&lt;/u&gt;:&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;1. Declare exchange name&lt;/div&gt;&lt;div&gt;&lt;b&gt;channel.assertExchange(&quot;terumo.dashboard&quot;)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;2. Declare queue name&lt;/div&gt;&lt;div&gt;&lt;b&gt;channel.assertQueue(&quot;terumo.dashboard.A&quot;)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;3. Bind queue to exchange&lt;/div&gt;&lt;div&gt;&lt;b&gt;channel.bindQueue(&quot;terumo.dashboard.A&quot;, &quot;terumo.dashboard&quot;, &quot;dashboard.A.#&quot;)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Publishing message&lt;/b&gt;&lt;/u&gt;:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;1. Publish to exchange name &quot;terumo.dashboard&quot;, with routing &quot;dashboard.A.bed.1&quot;&lt;/div&gt;&lt;div&gt;&lt;b&gt;channel.publish(&quot;terumo.dashboard&quot;, &quot;dashboard.A.bed.1&quot;, Buffer.from(&quot;messages&quot;))&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Listening to queue&lt;/b&gt;&lt;/u&gt;:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;1. Listen (subscribe) queue:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&quot;terumo.dashboard.A&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;channel.consume(&quot;terumo.dashboard.A&quot;, (msg) =&amp;gt; {}, {noAck: false})&lt;/b&gt;&lt;/div&gt;&lt;div&gt;--&amp;gt; msg.fields.routingKey = routing key --&amp;gt; &quot;dashboard.A.bed.1&quot;&lt;/div&gt;&lt;div&gt;--&amp;gt; msg.content.toString() = content of messages&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;spacingLeft=8;fillColor=default;strokeColor=default;" parent="1" vertex="1">
+                    <mxGeometry x="300" y="600" width="520" height="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-62" value="&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;http://localhost:3001&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="550" width="125" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-63" value="&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;http://localhost:3002&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="550" width="125" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-64" value="&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;http://localhost:3003&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="480" y="550" width="125" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-69" value="&lt;div&gt;NodeJS&lt;/div&gt;" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;spacingLeft=4;spacingBottom=4;" parent="1" vertex="1">
+                    <mxGeometry x="150" y="410" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-72" value="&lt;div&gt;Listen to queue:&lt;/div&gt;&lt;b&gt;dashboard.C.#&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="560" y="320" width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="vPWifO2nohYB73ZOBF65-50" value="&lt;div&gt;Publish message to &lt;u&gt;exhange&lt;/u&gt; &quot;&lt;b&gt;terumo.dashboard&lt;/b&gt;&quot;, with &lt;u&gt;routing key&lt;/u&gt;:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- &lt;/span&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;dashboard.A.bed.1&lt;br&gt;&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;-&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;dashboard.A.bed.2&lt;br&gt;&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;-&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;dashboard.B.bed.3&lt;br&gt;&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;-&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;dashboard.B.bed.4&lt;br&gt;&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;-&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;dashboard.B.bed.5&lt;br&gt;&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;-&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;dashboard.D.bed.6&lt;br&gt;&lt;/b&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;-&amp;nbsp;&lt;/span&gt;&lt;b style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;dashboard.C.bed.7&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="110" width="205" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-1" value="JSON Example:&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;{&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;&quot;deviceName&quot;: &quot;terumo&quot;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;&quot;dashboardName&quot;: &quot;A&quot;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;&quot;bedNo&quot;: &quot;1&quot;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;&quot;deviceId&quot;: &quot;xxxx&quot;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;&quot;time&quot;: &quot;yyyy-MM-ddTHH:mm:ss.fffZ&quot;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;...&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;...&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&lt;/span&gt;...&lt;/span&gt;&lt;/div&gt;&lt;div&gt;}&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;spacingLeft=8;strokeColor=default;fillColor=default;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="830" width="250" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="p_Rixp1IlAnWbd5VUr6E-18" target="vPWifO2nohYB73ZOBF65-38" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-18" value="Consumer&lt;div&gt;Service&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="360" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-20" value="&lt;div&gt;Listen to queue:&lt;/div&gt;&lt;b&gt;dashboard.A.#&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;spacingLeft=4;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="320" width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="p_Rixp1IlAnWbd5VUr6E-21" target="vPWifO2nohYB73ZOBF65-4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="p_Rixp1IlAnWbd5VUr6E-22" target="vPWifO2nohYB73ZOBF65-39" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-22" value="Consumer&lt;div&gt;Service&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="480" y="360" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-28" value="&lt;div&gt;NextJS&lt;/div&gt;" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;spacingLeft=4;spacingRight=4;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="530" width="40" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-29" value="&lt;div&gt;NextJS&lt;/div&gt;" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;spacingLeft=4;spacingRight=4;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="530" width="40" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-31" value="&lt;div&gt;NodeJS&lt;/div&gt;" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;spacingLeft=4;spacingBottom=4;" parent="1" vertex="1">
+                    <mxGeometry x="590" y="410" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="p_Rixp1IlAnWbd5VUr6E-34" value="&lt;div&gt;NodeJS&lt;/div&gt;" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;spacingLeft=4;spacingBottom=4;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="410" width="50" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="JSON mesti kirim ke RabbitMQ" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+                    <mxGeometry x="190" y="150" width="120" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="ab13ccb2-8838-4e63-81de-99c35362a0ec" name="@MyMacbookPro 2024-08-19 13:50:40" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2024-08-19T13:50:40.8725680+07:00" queuing="2024-08-19T13:50:40.8725680+07:00" start="2024-08-19T13:50:40.3662580+07:00" finish="2024-08-19T13:50:40.8769290+07:00" />
+  <TestSettings name="default" id="c8478686-f561-4c06-aabf-9041b4793639">
+    <Deployment runDeploymentRoot="_MyMacbookPro_2024-08-19_13_50_40" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="22f6e2ef-036d-4179-a73d-8de05a4463c3" testId="83d4dcf7-4868-1075-72a3-4d62fde5f2bb" testName="MessageBroker.Test.RabbitMQConnectionTests.Dispose_ShouldNotThrowException_WhenCalledMultipleTimes" computerName="MyMacbookPro" duration="00:00:00.0040568" startTime="2024-08-19T13:50:40.7561120+07:00" endTime="2024-08-19T13:50:40.7561250+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="22f6e2ef-036d-4179-a73d-8de05a4463c3" />
+    <UnitTestResult executionId="2e647220-297a-4b0b-baa8-b2bac68c6c26" testId="492b17ed-b55f-730d-6247-d415569f7f97" testName="MessageBroker.Test.RabbitMQConnectionTests.GetConnection_ShouldThrowObjectDisposedException_WhenDisposed" computerName="MyMacbookPro" duration="00:00:00.0001105" startTime="2024-08-19T13:50:40.8037620+07:00" endTime="2024-08-19T13:50:40.8037620+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2e647220-297a-4b0b-baa8-b2bac68c6c26" />
+    <UnitTestResult executionId="6749f09b-a30c-46f1-aeee-0644241909c4" testId="60e4fbf4-77ce-e75d-05c9-cb787b03915c" testName="MessageBroker.Test.RabbitMQConnectionTests.Dispose_ShouldDisposeConnection_WhenCalled" computerName="MyMacbookPro" duration="00:00:00.0073627" startTime="2024-08-19T13:50:40.8036200+07:00" endTime="2024-08-19T13:50:40.8036200+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6749f09b-a30c-46f1-aeee-0644241909c4" />
+    <UnitTestResult executionId="e719a428-af40-4446-8806-4fd1e464358a" testId="4834e875-de9a-d998-f913-4c77527b8c58" testName="MessageBroker.Test.RabbitMQConnectionTests.BrokerUnreachableException_ShouldBeSet_WhenConnectionFails" computerName="MyMacbookPro" duration="00:00:00.0084513" startTime="2024-08-19T13:50:40.7961920+07:00" endTime="2024-08-19T13:50:40.7961920+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e719a428-af40-4446-8806-4fd1e464358a" />
+    <UnitTestResult executionId="b6f44ba4-a330-4112-a0dd-e0ebc98c2cad" testId="f903ae3c-063d-0733-adb5-ca65dbca5c5e" testName="MessageBroker.Test.RabbitMQConnectionTests.GetConnection_ShouldReturnConnection_WhenNotDisposed" computerName="MyMacbookPro" duration="00:00:00.0318728" startTime="2024-08-19T13:50:40.7877240+07:00" endTime="2024-08-19T13:50:40.7877240+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b6f44ba4-a330-4112-a0dd-e0ebc98c2cad" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="MessageBroker.Test.RabbitMQConnectionTests.GetConnection_ShouldReturnConnection_WhenNotDisposed" storage="/users/bennychandra/dropbox/mywork/medinfras.com/qis/bbraun/medinfrasapi/messagebroker/test/bin/debug/net8.0/messagebroker.test.dll" id="f903ae3c-063d-0733-adb5-ca65dbca5c5e">
+      <Execution id="b6f44ba4-a330-4112-a0dd-e0ebc98c2cad" />
+      <TestMethod codeBase="/Users/bennychandra/Dropbox/MyWork/Medinfras.com/QIS/BBraun/MedinfrasAPI/MessageBroker/test/bin/Debug/net8.0/MessageBroker.Test.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="MessageBroker.Test.RabbitMQConnectionTests" name="GetConnection_ShouldReturnConnection_WhenNotDisposed" />
+    </UnitTest>
+    <UnitTest name="MessageBroker.Test.RabbitMQConnectionTests.Dispose_ShouldDisposeConnection_WhenCalled" storage="/users/bennychandra/dropbox/mywork/medinfras.com/qis/bbraun/medinfrasapi/messagebroker/test/bin/debug/net8.0/messagebroker.test.dll" id="60e4fbf4-77ce-e75d-05c9-cb787b03915c">
+      <Execution id="6749f09b-a30c-46f1-aeee-0644241909c4" />
+      <TestMethod codeBase="/Users/bennychandra/Dropbox/MyWork/Medinfras.com/QIS/BBraun/MedinfrasAPI/MessageBroker/test/bin/Debug/net8.0/MessageBroker.Test.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="MessageBroker.Test.RabbitMQConnectionTests" name="Dispose_ShouldDisposeConnection_WhenCalled" />
+    </UnitTest>
+    <UnitTest name="MessageBroker.Test.RabbitMQConnectionTests.Dispose_ShouldNotThrowException_WhenCalledMultipleTimes" storage="/users/bennychandra/dropbox/mywork/medinfras.com/qis/bbraun/medinfrasapi/messagebroker/test/bin/debug/net8.0/messagebroker.test.dll" id="83d4dcf7-4868-1075-72a3-4d62fde5f2bb">
+      <Execution id="22f6e2ef-036d-4179-a73d-8de05a4463c3" />
+      <TestMethod codeBase="/Users/bennychandra/Dropbox/MyWork/Medinfras.com/QIS/BBraun/MedinfrasAPI/MessageBroker/test/bin/Debug/net8.0/MessageBroker.Test.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="MessageBroker.Test.RabbitMQConnectionTests" name="Dispose_ShouldNotThrowException_WhenCalledMultipleTimes" />
+    </UnitTest>
+    <UnitTest name="MessageBroker.Test.RabbitMQConnectionTests.GetConnection_ShouldThrowObjectDisposedException_WhenDisposed" storage="/users/bennychandra/dropbox/mywork/medinfras.com/qis/bbraun/medinfrasapi/messagebroker/test/bin/debug/net8.0/messagebroker.test.dll" id="492b17ed-b55f-730d-6247-d415569f7f97">
+      <Execution id="2e647220-297a-4b0b-baa8-b2bac68c6c26" />
+      <TestMethod codeBase="/Users/bennychandra/Dropbox/MyWork/Medinfras.com/QIS/BBraun/MedinfrasAPI/MessageBroker/test/bin/Debug/net8.0/MessageBroker.Test.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="MessageBroker.Test.RabbitMQConnectionTests" name="GetConnection_ShouldThrowObjectDisposedException_WhenDisposed" />
+    </UnitTest>
+    <UnitTest name="MessageBroker.Test.RabbitMQConnectionTests.BrokerUnreachableException_ShouldBeSet_WhenConnectionFails" storage="/users/bennychandra/dropbox/mywork/medinfras.com/qis/bbraun/medinfrasapi/messagebroker/test/bin/debug/net8.0/messagebroker.test.dll" id="4834e875-de9a-d998-f913-4c77527b8c58">
+      <Execution id="e719a428-af40-4446-8806-4fd1e464358a" />
+      <TestMethod codeBase="/Users/bennychandra/Dropbox/MyWork/Medinfras.com/QIS/BBraun/MedinfrasAPI/MessageBroker/test/bin/Debug/net8.0/MessageBroker.Test.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="MessageBroker.Test.RabbitMQConnectionTests" name="BrokerUnreachableException_ShouldBeSet_WhenConnectionFails" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="83d4dcf7-4868-1075-72a3-4d62fde5f2bb" executionId="22f6e2ef-036d-4179-a73d-8de05a4463c3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="492b17ed-b55f-730d-6247-d415569f7f97" executionId="2e647220-297a-4b0b-baa8-b2bac68c6c26" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60e4fbf4-77ce-e75d-05c9-cb787b03915c" executionId="6749f09b-a30c-46f1-aeee-0644241909c4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4834e875-de9a-d998-f913-4c77527b8c58" executionId="e719a428-af40-4446-8806-4fd1e464358a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f903ae3c-063d-0733-adb5-ca65dbca5c5e" executionId="b6f44ba4-a330-4112-a0dd-e0ebc98c2cad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="5" executed="5" passed="5" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET 8.0.8)
+[xUnit.net 00:00:00.04]   Discovering: MessageBroker.Test
+[xUnit.net 00:00:00.06]   Discovered:  MessageBroker.Test
+[xUnit.net 00:00:00.06]   Starting:    MessageBroker.Test
+YYYYY RabbitMQConnectionTests Dispose
+YYYYY RabbitMQConnectionTests Dispose
+YYYYY RabbitMQConnectionTests Dispose
+YYYYY RabbitMQConnectionTests Dispose
+YYYYY RabbitMQConnectionTests Dispose
+[xUnit.net 00:00:00.15]   Finished:    MessageBroker.Test
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

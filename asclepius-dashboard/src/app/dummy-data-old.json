@@ -1,0 +1,806 @@
+[
+  {
+    "patient_name": "John Doe",
+    "gender": "male",
+    "age": 29,
+    "doctor_name": "Dr. Smith",
+    "room": "101",
+    "bed": "A1",
+    "vital_signs": {
+      "bp": "120/80",
+      "map": "93",
+      "hr": "75",
+      "rr": "18",
+      "spo2": "98%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dopamine",
+        "dose_rate": "5.0 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "25.00 mL",
+          "infused_amount": "50.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Epinephrine",
+        "dose_rate": "0.1 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "66%"
+        }
+      },
+      {
+        "medicine": "Epinephrine",
+        "dose_rate": "0.1 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "66%"
+        }
+      } 
+    ]
+  },
+  {
+    "patient_name": "Jane Doe",
+    "gender": "female",
+    "age": 29,
+    "doctor_name": "Dr. Johnson",
+    "room": "102",
+    "bed": "B3",
+    "vital_signs": {
+      "bp": "110/70",
+      "map": "80",
+      "hr": "80",
+      "rr": "16",
+      "spo2": "97%"
+    },
+    "ews": false,
+    "heart": true,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Norepinephrine",
+        "dose_rate": "0.2 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "20.00 mL",
+          "infused_amount": "40.00 mL",
+          "progress_percentage": "60%"
+        }
+      },
+      {
+        "medicine": "Norepinephrine",
+        "dose_rate": "0.2 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "20.00 mL",
+          "infused_amount": "40.00 mL",
+          "progress_percentage": "60%"
+        }
+      },
+      {
+        "medicine": "Norepinephrine",
+        "dose_rate": "0.2 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "20.00 mL",
+          "infused_amount": "40.00 mL",
+          "progress_percentage": "60%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Alice Johnson",
+    "gender": "female",
+    "age": 45,
+    "doctor_name": "Dr. Brown",
+    "room": "103",
+    "bed": "C2",
+    "vital_signs": {
+      "bp": "130/85",
+      "map": "100",
+      "hr": "72",
+      "rr": "20",
+      "spo2": "96%"
+    },
+    "ews": true,
+    "heart": false,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dobutamine",
+        "dose_rate": "2.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "30.00 mL",
+          "infused_amount": "60.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Michael Smith",
+    "gender": "male",
+    "age": 34,
+    "doctor_name": "Dr. White",
+    "room": "104",
+    "bed": "D4",
+    "vital_signs": {
+      "bp": "140/90",
+      "map": "107",
+      "hr": "85",
+      "rr": "22",
+      "spo2": "95%"
+    },
+    "ews": false,
+    "heart": true,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      },
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      },
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Emily Davis",
+    "gender": "female",
+    "age": 50,
+    "doctor_name": "Dr. Green",
+    "room": "105",
+    "bed": "E1",
+    "vital_signs": {
+      "bp": "115/75",
+      "map": "88",
+      "hr": "78",
+      "rr": "17",
+      "spo2": "99%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Milrinone",
+        "dose_rate": "0.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "40.00 mL",
+          "infused_amount": "80.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Milrinone",
+        "dose_rate": "0.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "40.00 mL",
+          "infused_amount": "80.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "David Wilson",
+    "gender": "male",
+    "age": 60,
+    "doctor_name": "Dr. Black",
+    "room": "106",
+    "bed": "F3",
+    "vital_signs": {
+      "bp": "125/80",
+      "map": "95",
+      "hr": "70",
+      "rr": "19",
+      "spo2": "97%"
+    },
+    "ews": false,
+    "heart": false,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Nitroglycerin",
+        "dose_rate": "10 mcg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "50.00 mL",
+          "infused_amount": "100.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Sophia Martinez",
+    "gender": "female",
+    "age": 28,
+    "doctor_name": "Dr. Lee",
+    "room": "107",
+    "bed": "G2",
+    "vital_signs": {
+      "bp": "118/76",
+      "map": "90",
+      "hr": "74",
+      "rr": "18",
+      "spo2": "98%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Insulin",
+        "dose_rate": "2 units/hr",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Insulin",
+        "dose_rate": "2 units/hr",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "James Brown",
+    "gender": "male",
+    "age": 35,
+    "doctor_name": "Dr. Taylor",
+    "room": "108",
+    "bed": "H4",
+    "vital_signs": {
+      "bp": "130/85",
+      "map": "100",
+      "hr": "72",
+      "rr": "20",
+      "spo2": "96%"
+    },
+    "ews": true,
+    "heart": false,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dobutamine",
+        "dose_rate": "2.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "30.00 mL",
+          "infused_amount": "60.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Olivia Garcia",
+    "gender": "female",
+    "age": 40,
+    "doctor_name": "Dr. Harris",
+    "room": "109",
+    "bed": "I1",
+    "vital_signs": {
+      "bp": "120/80",
+      "map": "93",
+      "hr": "75",
+      "rr": "18",
+      "spo2": "98%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dopamine",
+        "dose_rate": "5.0 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "25.00 mL",
+          "infused_amount": "50.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Epinephrine",
+        "dose_rate": "0.1 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "66%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "William Rodriguez",
+    "gender": "male",
+    "age": 55,
+    "doctor_name": "Dr. Clark",
+    "room": "110",
+    "bed": "J3",
+    "vital_signs": {
+      "bp": "140/90",
+      "map": "107",
+      "hr": "85",
+      "rr": "22",
+      "spo2": "95%"
+    },
+    "ews": false,
+    "heart": true,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      },
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Emma Martinez",
+    "gender": "female",
+    "age": 30,
+    "doctor_name": "Dr. Lewis",
+    "room": "111",
+    "bed": "K2",
+    "vital_signs": {
+      "bp": "118/76",
+      "map": "90",
+      "hr": "74",
+      "rr": "18",
+      "spo2": "98%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Insulin",
+        "dose_rate": "2 units/hr",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Insulin",
+        "dose_rate": "2 units/hr",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Noah Hernandez",
+    "gender": "male",
+    "age": 25,
+    "doctor_name": "Dr. Walker",
+    "room": "112",
+    "bed": "L4",
+    "vital_signs": {
+      "bp": "125/80",
+      "map": "95",
+      "hr": "70",
+      "rr": "19",
+      "spo2": "97%"
+    },
+    "ews": false,
+    "heart": false,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Nitroglycerin",
+        "dose_rate": "10 mcg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "50.00 mL",
+          "infused_amount": "100.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Ava Lopez",
+    "gender": "female",
+    "age": 38,
+    "doctor_name": "Dr. Hall",
+    "room": "113",
+    "bed": "M1",
+    "vital_signs": {
+      "bp": "115/75",
+      "map": "88",
+      "hr": "78",
+      "rr": "17",
+      "spo2": "99%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Milrinone",
+        "dose_rate": "0.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "40.00 mL",
+          "infused_amount": "80.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Milrinone",
+        "dose_rate": "0.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "40.00 mL",
+          "infused_amount": "80.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Liam Gonzalez",
+    "gender": "male",
+    "age": 42,
+    "doctor_name": "Dr. Allen",
+    "room": "114",
+    "bed": "N3",
+    "vital_signs": {
+      "bp": "130/85",
+      "map": "100",
+      "hr": "72",
+      "rr": "20",
+      "spo2": "96%"
+    },
+    "ews": true,
+    "heart": false,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dobutamine",
+        "dose_rate": "2.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "30.00 mL",
+          "infused_amount": "60.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Mia Wilson",
+    "gender": "female",
+    "age": 33,
+    "doctor_name": "Dr. Young",
+    "room": "115",
+    "bed": "O2",
+    "vital_signs": {
+      "bp": "120/80",
+      "map": "93",
+      "hr": "75",
+      "rr": "18",
+      "spo2": "98%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dopamine",
+        "dose_rate": "5.0 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "25.00 mL",
+          "infused_amount": "50.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Epinephrine",
+        "dose_rate": "0.1 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "66%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Ethan Anderson",
+    "gender": "male",
+    "age": 48,
+    "doctor_name": "Dr. King",
+    "room": "116",
+    "bed": "P4",
+    "vital_signs": {
+      "bp": "140/90",
+      "map": "107",
+      "hr": "85",
+      "rr": "22",
+      "spo2": "95%"
+    },
+    "ews": false,
+    "heart": true,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      },
+      {
+        "medicine": "Vasopressin",
+        "dose_rate": "0.04 units/min",
+        "infused_progress_bar": {
+          "remaining_volume": "10.00 mL",
+          "infused_amount": "20.00 mL",
+          "progress_percentage": "33%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Isabella Thomas",
+    "gender": "female",
+    "age": 27,
+    "doctor_name": "Dr. Wright",
+    "room": "117",
+    "bed": "Q1",
+    "vital_signs": {
+      "bp": "118/76",
+      "map": "90",
+      "hr": "74",
+      "rr": "18",
+      "spo2": "98%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Insulin",
+        "dose_rate": "2 units/hr",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Insulin",
+        "dose_rate": "2 units/hr",
+        "infused_progress_bar": {
+          "remaining_volume": "15.00 mL",
+          "infused_amount": "30.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "James Moore",
+    "gender": "male",
+    "age": 52,
+    "doctor_name": "Dr. Scott",
+    "room": "118",
+    "bed": "R3",
+    "vital_signs": {
+      "bp": "125/80",
+      "map": "95",
+      "hr": "70",
+      "rr": "19",
+      "spo2": "97%"
+    },
+    "ews": false,
+    "heart": false,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Nitroglycerin",
+        "dose_rate": "10 mcg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "50.00 mL",
+          "infused_amount": "100.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Charlotte Taylor",
+    "gender": "female",
+    "age": 36,
+    "doctor_name": "Dr. Adams",
+    "room": "119",
+    "bed": "S2",
+    "vital_signs": {
+      "bp": "115/75",
+      "map": "88",
+      "hr": "78",
+      "rr": "17",
+      "spo2": "99%"
+    },
+    "ews": true,
+    "heart": true,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Milrinone",
+        "dose_rate": "0.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "40.00 mL",
+          "infused_amount": "80.00 mL",
+          "progress_percentage": "50%"
+        }
+      },
+      {
+        "medicine": "Milrinone",
+        "dose_rate": "0.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "40.00 mL",
+          "infused_amount": "80.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Benjamin Lee",
+    "gender": "male",
+    "age": 31,
+    "doctor_name": "Dr. Baker",
+    "room": "120",
+    "bed": "T4",
+    "vital_signs": {
+      "bp": "130/85",
+      "map": "100",
+      "hr": "72",
+      "rr": "20",
+      "spo2": "96%"
+    },
+    "ews": true,
+    "heart": false,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dobutamine",
+        "dose_rate": "2.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "30.00 mL",
+          "infused_amount": "60.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Mr. Sum Ting Wong",
+    "gender": "male",
+    "age": 31,
+    "doctor_name": "Dr. Baker",
+    "room": "120",
+    "bed": "T4",
+    "vital_signs": {
+      "bp": "130/85",
+      "map": "100",
+      "hr": "72",
+      "rr": "20",
+      "spo2": "96%"
+    },
+    "ews": true,
+    "heart": false,
+    "alergy": false,
+    "fatigue": true,
+    "progress_bar": [
+      {
+        "medicine": "Dobutamine",
+        "dose_rate": "2.5 mcg/kg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "30.00 mL",
+          "infused_amount": "60.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  },
+  {
+    "patient_name": "Jamey Moore",
+    "gender": "female",
+    "age": 52,
+    "doctor_name": "Dr. Scott",
+    "room": "118",
+    "bed": "R3",
+    "vital_signs": {
+      "bp": "125/80",
+      "map": "95",
+      "hr": "70",
+      "rr": "19",
+      "spo2": "97%"
+    },
+    "ews": false,
+    "heart": false,
+    "alergy": true,
+    "fatigue": false,
+    "progress_bar": [
+      {
+        "medicine": "Nitroglycerin",
+        "dose_rate": "10 mcg/min",
+        "infused_progress_bar": {
+          "remaining_volume": "50.00 mL",
+          "infused_amount": "100.00 mL",
+          "progress_percentage": "50%"
+        }
+      }
+    ]
+  }
+]

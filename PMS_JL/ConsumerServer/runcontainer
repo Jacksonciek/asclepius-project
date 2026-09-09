@@ -1,0 +1,21 @@
+#!/bin/bash
+
+# Check if the Docker network 'hl7-network' already exists
+if ! docker network ls | grep -q hl7-network; then
+  # create the docker network if it doesn't exist
+  docker network create hl7-network
+fi
+
+# build the docker image
+docker build -t hl7server .
+
+# run the docker container
+docker run \
+   -d \
+   -it \
+   --name hl7-server \
+   --hostname hl7-server \
+   --network hl7-network \
+   -p 4000:4000 \
+   -e RABBITMQ_URL=amqp://hl7-rabbitmq:5672 \
+   hl7server

@@ -1,0 +1,13 @@
+Project ini terdiri dari 2 folder penting:
+1. asclepius-dashboard
+2. asclepius-simulation
+
+Untuk menjalankan kedua file tersebut, alangkah baiknya asclepius-dashboard, asclepius-simulation, dan file docker-compose.yml berada pada 1 level directory yang sama.
+
+Untuk kondisi sekarang memang semua berada di dalam folder asclepius-dashboard karena setup git pertama kali ada di folder tersebut.
+
+Untuk menjalankan program setelah memindahkan folder ke 1 level directory yang sama, maka di asclepius-dashboard dijalankan `npm run dev` dan di asclepius-simulation harus berada pada directory src dan jalankan `node publisher.js` (Data 1) atau  `node publisher2.js` (Data 2), serta `node index.js` sebagai consumer nya.
+
+Jangan lupa `npm i` seperti biasa pada masing-masing folder asclepius-dashboard dan asclepius-simulation.
+
+Thankyouu !!
