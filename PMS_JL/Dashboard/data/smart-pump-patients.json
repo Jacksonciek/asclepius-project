@@ -13,15 +13,15 @@
       "room_name": "ICU 101",
       "bed": "ICU101-1",
       "vital_signs": {
-        "bp": "80/46",
-        "map": "57.33",
-        "hr": "48",
-        "rr": "59",
-        "spo2": "50"
+        "bp": "118/76",
+        "map": "90",
+        "hr": "88",
+        "rr": "18",
+        "spo2": "97"
       },
       "ews": false,
       "dnr": false,
-      "alergy": false,
+      "alergy": true,
       "fallrisk": false,
       "progress_bar": [
         {
@@ -63,16 +63,16 @@
       "room_name": "ICU 102",
       "bed": "ICU102-1",
       "vital_signs": {
-        "bp": "80/46",
-        "map": "57.33",
-        "hr": "48",
-        "rr": "59",
-        "spo2": "50"
+        "bp": "132/84",
+        "map": "100",
+        "hr": "76",
+        "rr": "16",
+        "spo2": "95"
       },
       "ews": false,
       "dnr": false,
       "alergy": false,
-      "fallrisk": false,
+      "fallrisk": true,
       "progress_bar": [
         {
           "pump_device_serial_number": "DEMO-PUMP-20",
@@ -101,13 +101,13 @@
       "room_name": "ICU 103",
       "bed": "ICU103-1",
       "vital_signs": {
-        "bp": "80/46",
-        "map": "57.33",
-        "hr": "48",
-        "rr": "59",
-        "spo2": "50"
+        "bp": "96/60",
+        "map": "72",
+        "hr": "104",
+        "rr": "22",
+        "spo2": "93"
       },
-      "ews": false,
+      "ews": true,
       "dnr": false,
       "alergy": false,
       "fallrisk": false,
@@ -163,11 +163,11 @@
       "room_name": "ICU 104",
       "bed": "ICU104-1",
       "vital_signs": {
-        "bp": "80/46",
-        "map": "57.33",
-        "hr": "48",
-        "rr": "59",
-        "spo2": "50"
+        "bp": "124/80",
+        "map": "95",
+        "hr": "70",
+        "rr": "14",
+        "spo2": "98"
       },
       "ews": false,
       "dnr": false,
@@ -213,15 +213,15 @@
       "room_name": "ICU 105",
       "bed": "ICU105-1",
       "vital_signs": {
-        "bp": "80/46",
-        "map": "57.33",
-        "hr": "48",
-        "rr": "59",
-        "spo2": "50"
+        "bp": "110/70",
+        "map": "83",
+        "hr": "92",
+        "rr": "20",
+        "spo2": "96"
       },
       "ews": false,
       "dnr": false,
-      "alergy": false,
+      "alergy": true,
       "fallrisk": false,
       "progress_bar": [
         {
@@ -251,16 +251,16 @@
       "room_name": "ICU 106",
       "bed": "ICU106-1",
       "vital_signs": {
-        "bp": "80/46",
-        "map": "57.33",
-        "hr": "48",
-        "rr": "59",
-        "spo2": "50"
+        "bp": "140/90",
+        "map": "107",
+        "hr": "64",
+        "rr": "15",
+        "spo2": "94"
       },
       "ews": false,
-      "dnr": false,
+      "dnr": true,
       "alergy": false,
-      "fallrisk": false,
+      "fallrisk": true,
       "progress_bar": [
         {
           "pump_device_serial_number": "DEMO-PUMP-60",

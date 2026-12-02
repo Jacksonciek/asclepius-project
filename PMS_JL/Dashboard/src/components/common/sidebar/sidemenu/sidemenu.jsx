@@ -21,6 +21,14 @@ export const MENUITEMS = [
             selected: false, 
             dirchange: false, 
             title: 'ICU Monitor' 
+         },
+         { 
+            path: `${import.meta.env.BASE_URL}dashboards/smart-pump`, 
+            type: 'link', 
+            active: false, 
+            selected: false, 
+            dirchange: false, 
+            title: 'Smart Pump Display' 
          }
       ]
    },

@@ -1,0 +1,13 @@
+/* The original page ran on Tailwind 4 preflight, where headings inherit size and weight.
+   This app's global (Ynex) styles size headings, so restore the preflight behaviour here. */
+:where(.smartpump-page) h1,
+:where(.smartpump-page) h2,
+:where(.smartpump-page) h3,
+:where(.smartpump-page) h4,
+:where(.smartpump-page) h5,
+:where(.smartpump-page) h6 {
+  font-size: inherit;
+  margin: 0;
+  line-height: inherit;
+}
+.smartpump-page { font-family: Inter, system-ui, sans-serif; }

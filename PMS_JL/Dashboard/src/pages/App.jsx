@@ -8,13 +8,14 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 import store from "../redux/store";
 import { Provider } from "react-redux";
 import { Outlet } from "react-router-dom";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
 import Tabtotop from "../components/common/tabtotop/tabtotop";
 
 function App() {
    const [MyclassName, setMyClass] = useState("");
    const [lateLoad, setlateLoad] = useState(false);
    const navigate = useNavigate();
+   const location = useLocation();
 
    useEffect(() => {
       import("preline");
@@ -23,8 +24,8 @@ function App() {
       setlateLoad(true);
    });
    useEffect(() => {
-      navigate("/dashboards/icumonitor");
-   }, [navigate]);
+      if (location.pathname === "/") navigate("/dashboards/icumonitor");
+   }, [navigate, location.pathname]);
 
    return (
       <Fragment>
