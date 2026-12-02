@@ -4,6 +4,7 @@ import Bed from "../../../components/common/bed/bed";
 import TaskTables from "../../../components/common/bed/tasktables";
 import AlertTables from "../../../components/common/bed/alerttables";
 import Modal from "../../../components/common/bed/Modal";
+import { subscribeIcuEvents } from "../../../api/deviceStream";
 
 const maxCardDisplay = 4;
 const blankBed = [
@@ -71,7 +72,6 @@ const Icumonitor = () => {
   const [userClicked, setUserClicked] = useState(false);
   const [alertsData, setAlertsData] = useState([]);
   const [tasksData, setTasksData] = useState([]);
-  const eventSourceUrl = "https://localhost:4000/events";
   const [modalData, setModalData] = useState({
     msgType: null,
     time: null,
@@ -126,6 +126,8 @@ const Icumonitor = () => {
     alertText: null,
   });
   const statusTimers = useRef({});
+  const bedsRef = useRef([]);
+  bedsRef.current = beds;
   const openModal = () => setModalOpen(true);
   const closeModal = () => setModalOpen(false);
 
@@ -349,51 +351,26 @@ const Icumonitor = () => {
     });
   };
   useEffect(() => {
-    let eventSource;
-    let retryInterval;
-
-    const connectToSource = () => {
-      console.log(`Connecting to event source '${eventSourceUrl}'...`);
-
-      const eventSource = new EventSource(eventSourceUrl);
-
-      console.log("eventSource:", eventSource);
-
-      eventSource.onmessage = (event) => {
-        const newData = JSON.parse(event.data);
-        processNewData(newData);
-        console.log("NEW DATA: ", newData);
-      };
-
-      eventSource.onopen = () => {
-        if (retryInterval) {
-          clearInterval(retryInterval);
-          retryInterval = null;
-        }
-      };
-
-      eventSource.onerror = () => {
-        console.log(
-          `Error connecting to event source '${eventSourceUrl}'. Retrying...`
-        );
-        eventSource.close();
-        if (!retryInterval) {
-          retryInterval = setInterval(connectToSource, 15000); // Retry every 15 seconds
-        }
-      };
-    };
-
-    connectToSource();
-
+    // Demo mode: the SSE stream from the consumer server is replaced by an
+    // in-browser simulator that emits the same HL7-derived JSON messages.
+    const unsubscribe = subscribeIcuEvents((newData) => processNewData(newData));
     return () => {
-      if (eventSource) {
-        eventSource.close();
-      }
-      if (retryInterval) {
-        clearInterval(retryInterval);
-      }
+      unsubscribe();
       // Clear all timers on component unmount
       Object.values(statusTimers.current).forEach(clearTimeout);
+    };
+  }, []);
+  // Guided tour hooks: open the first active bed / close the detail modal
+  useEffect(() => {
+    const openFirst = () => {
+      const bed = bedsRef.current.find((b) => b.status);
+      if (bed) handleClick(bed);
+    };
+    window.addEventListener("demo:open-bed", openFirst);
+    window.addEventListener("demo:close-bed", closeModal);
+    return () => {
+      window.removeEventListener("demo:open-bed", openFirst);
+      window.removeEventListener("demo:close-bed", closeModal);
     };
   }, []);
   useEffect(() => {
@@ -433,14 +410,14 @@ const Icumonitor = () => {
   return (
     <Fragment>
       <Pageheader
-        currentpage="VIP I Room"
+        currentpage="ICU Monitor · VIP I Room"
         // activepage="Dashboards"
         // mainpage="Icumonitor"
       />
       <div className="grid grid-cols-12 gap-x-6">
         <div className="xxl:col-span-12 col-span-12">
           <div className="grid grid-cols-8 gap-x-6">
-            <div className="grid grid-cols-6 col-span-6 gap-x-6">
+            <div className="grid grid-cols-6 col-span-6 gap-x-6" data-tour="icu-beds">
               {displayedBeds.map((bed, index) => (
                 <div
                   className={`xxl:col-span-3 xl:col-span-3 lg:col-span-12 col-span-12 ${
@@ -455,7 +432,7 @@ const Icumonitor = () => {
                 </div>
               ))}
             </div>
-            <div className="col-span-2">
+            <div className="col-span-2" data-tour="icu-side">
               <TaskTables data={tasksData} onClick={handleClearAllTasks} />
               <AlertTables data={alertsData} onClick={handleClearAllAlerts} />
             </div>

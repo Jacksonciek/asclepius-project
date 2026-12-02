@@ -1,0 +1,39 @@
+{
+  "_note": "Fictional demo data. Shape follows the JSON messages published by PublisherSimulator (simulate mode). volume = syringe volume in mL, durationSec = how long one infusion cycle lasts in the demo.",
+  "serviceUnit": { "code": "ICU", "name": "Intensive Care Unit" },
+  "room": { "code": "VIP-I", "name": "VIP I Room" },
+  "beds": [
+    {
+      "bedCode": "0001", "deviceID": "pump-0001", "physicianName": "Dr. Alex Morgan (Demo)",
+      "patient": { "medicalNo": "DEMO-0001", "name": "Jane Doe", "gender": "0003^F", "age": "25", "photo": "", "weight": "54.0", "height": "160.0", "diagnosis": "J80 - Respiratory Distress (demo)" },
+      "infuse": { "drugName": "Dopamine", "drugTextColor": "#000", "drugBgColor": "#ffc6ef", "doseRate": "5.0", "doseRateUnit": "mcg/kg/min" },
+      "volume": 50, "durationSec": 70,
+      "vitalSigns": { "Bp": "118/76", "Map": "90", "Hr": "88", "Rr": "18", "SpO2": "97" },
+      "clinicalRisks": { "Alergies": true, "risikoJatuh": false, "dnr": false, "ews": false }
+    },
+    {
+      "bedCode": "0002", "deviceID": "pump-0002", "physicianName": "Dr. Sam Rivera (Demo)",
+      "patient": { "medicalNo": "DEMO-0002", "name": "John Smith", "gender": "0003^M", "age": "61", "photo": "", "weight": "72.0", "height": "171.0", "diagnosis": "I50 - Heart Failure (demo)" },
+      "infuse": { "drugName": "Furosemide", "drugTextColor": "#000", "drugBgColor": "#d9f99d", "doseRate": "2.0", "doseRateUnit": "mg/h" },
+      "volume": 20, "durationSec": 45,
+      "vitalSigns": { "Bp": "132/84", "Map": "100", "Hr": "76", "Rr": "16", "SpO2": "95" },
+      "clinicalRisks": { "Alergies": false, "risikoJatuh": true, "dnr": false, "ews": true }
+    },
+    {
+      "bedCode": "0003", "deviceID": "pump-0003", "physicianName": "Dr. Alex Morgan (Demo)",
+      "patient": { "medicalNo": "DEMO-0003", "name": "Maria Garcia", "gender": "0003^F", "age": "47", "photo": "", "weight": "63.0", "height": "158.0", "diagnosis": "R57 - Shock (demo)" },
+      "infuse": { "drugName": "Dobutamine", "drugTextColor": "#000", "drugBgColor": "#98f2f5", "doseRate": "7.5", "doseRateUnit": "mcg/kg/min" },
+      "volume": 50, "durationSec": 95,
+      "vitalSigns": { "Bp": "96/60", "Map": "72", "Hr": "104", "Rr": "22", "SpO2": "93" },
+      "clinicalRisks": { "Alergies": false, "risikoJatuh": false, "dnr": true, "ews": true }
+    },
+    {
+      "bedCode": "0004", "deviceID": "pump-0004", "physicianName": "Dr. Chris Lee (Demo)",
+      "patient": { "medicalNo": "DEMO-0004", "name": "Robert Brown", "gender": "0003^M", "age": "55", "photo": "", "weight": "80.0", "height": "175.0", "diagnosis": "G89 - Post-operative Pain (demo)" },
+      "infuse": { "drugName": "Fentanyl", "drugTextColor": "#000", "drugBgColor": "#83d1e3", "doseRate": "1.5", "doseRateUnit": "mcg/kg/h" },
+      "volume": 30, "durationSec": 120,
+      "vitalSigns": { "Bp": "124/80", "Map": "95", "Hr": "70", "Rr": "14", "SpO2": "98" },
+      "clinicalRisks": { "Alergies": false, "risikoJatuh": true, "dnr": false, "ews": false }
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "_note": "Fictional demo data. Same message shape as the RabbitMQ publisher in asclepius-simulation (publisher.js).",
+  "patients": [
+    {
+      "medicalNo": "DEMO-0001",
+      "patient_name": "JANE DOE",
+      "gender": "female",
+      "age": 34,
+      "doctor_name": "DR. ALEX MORGAN (DEMO)",
+      "service_unit_code": "ANN",
+      "service_unit_name": "ANNA",
+      "room_code": "ICU101",
+      "room_name": "ICU 101",
+      "bed": "ICU101-1",
+      "vital_signs": {
+        "bp": "80/46",
+        "map": "57.33",
+        "hr": "48",
+        "rr": "59",
+        "spo2": "50"
+      },
+      "ews": false,
+      "dnr": false,
+      "alergy": false,
+      "fallrisk": false,
+      "progress_bar": [
+        {
+          "pump_device_serial_number": "DEMO-PUMP-10",
+          "medicine": "Dopamine (200 mg/50 ml)",
+          "dose_rate": 7.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 48,
+            "infused_amount": 2,
+            "amount_unit": "mL",
+            "progress_percentage": 96
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-11",
+          "medicine": "Norepinephrine (4 mg/50 ml)",
+          "dose_rate": 2,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 30,
+            "infused_amount": 20,
+            "amount_unit": "mL",
+            "progress_percentage": 60
+          }
+        }
+      ],
+      "list_alert": []
+    },
+    {
+      "medicalNo": "DEMO-0002",
+      "patient_name": "JOHN SMITH",
+      "gender": "male",
+      "age": 61,
+      "doctor_name": "DR. SAM RIVERA (DEMO)",
+      "service_unit_code": "ANN",
+      "service_unit_name": "ANNA",
+      "room_code": "ICU102",
+      "room_name": "ICU 102",
+      "bed": "ICU102-1",
+      "vital_signs": {
+        "bp": "80/46",
+        "map": "57.33",
+        "hr": "48",
+        "rr": "59",
+        "spo2": "50"
+      },
+      "ews": false,
+      "dnr": false,
+      "alergy": false,
+      "fallrisk": false,
+      "progress_bar": [
+        {
+          "pump_device_serial_number": "DEMO-PUMP-20",
+          "medicine": "Norepinephrine (4 mg/50 ml)",
+          "dose_rate": 7.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 48,
+            "infused_amount": 2,
+            "amount_unit": "mL",
+            "progress_percentage": 96
+          }
+        }
+      ],
+      "list_alert": []
+    },
+    {
+      "medicalNo": "DEMO-0003",
+      "patient_name": "MARIA GARCIA",
+      "gender": "female",
+      "age": 47,
+      "doctor_name": "DR. ALEX MORGAN (DEMO)",
+      "service_unit_code": "ANN",
+      "service_unit_name": "ANNA",
+      "room_code": "ICU103",
+      "room_name": "ICU 103",
+      "bed": "ICU103-1",
+      "vital_signs": {
+        "bp": "80/46",
+        "map": "57.33",
+        "hr": "48",
+        "rr": "59",
+        "spo2": "50"
+      },
+      "ews": false,
+      "dnr": false,
+      "alergy": false,
+      "fallrisk": false,
+      "progress_bar": [
+        {
+          "pump_device_serial_number": "DEMO-PUMP-30",
+          "medicine": "Fentanyl (500 mcg/50 ml)",
+          "dose_rate": 7.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 48,
+            "infused_amount": 2,
+            "amount_unit": "mL",
+            "progress_percentage": 96
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-31",
+          "medicine": "Midazolam (50 mg/50 ml)",
+          "dose_rate": 2,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 30,
+            "infused_amount": 20,
+            "amount_unit": "mL",
+            "progress_percentage": 60
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-32",
+          "medicine": "Furosemide (20 mg/20 ml)",
+          "dose_rate": 4.2,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 22,
+            "infused_amount": 28,
+            "amount_unit": "mL",
+            "progress_percentage": 44
+          }
+        }
+      ],
+      "list_alert": []
+    },
+    {
+      "medicalNo": "DEMO-0004",
+      "patient_name": "ROBERT BROWN",
+      "gender": "male",
+      "age": 55,
+      "doctor_name": "DR. CHRIS LEE (DEMO)",
+      "service_unit_code": "ANN",
+      "service_unit_name": "ANNA",
+      "room_code": "ICU104",
+      "room_name": "ICU 104",
+      "bed": "ICU104-1",
+      "vital_signs": {
+        "bp": "80/46",
+        "map": "57.33",
+        "hr": "48",
+        "rr": "59",
+        "spo2": "50"
+      },
+      "ews": false,
+      "dnr": false,
+      "alergy": false,
+      "fallrisk": false,
+      "progress_bar": [
+        {
+          "pump_device_serial_number": "DEMO-PUMP-40",
+          "medicine": "Midazolam (50 mg/50 ml)",
+          "dose_rate": 7.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 48,
+            "infused_amount": 2,
+            "amount_unit": "mL",
+            "progress_percentage": 96
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-41",
+          "medicine": "Furosemide (20 mg/20 ml)",
+          "dose_rate": 2,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 30,
+            "infused_amount": 20,
+            "amount_unit": "mL",
+            "progress_percentage": 60
+          }
+        }
+      ],
+      "list_alert": []
+    },
+    {
+      "medicalNo": "DEMO-0005",
+      "patient_name": "EMILY CLARK",
+      "gender": "female",
+      "age": 29,
+      "doctor_name": "DR. CHRIS LEE (DEMO)",
+      "service_unit_code": "ANN",
+      "service_unit_name": "ANNA",
+      "room_code": "ICU105",
+      "room_name": "ICU 105",
+      "bed": "ICU105-1",
+      "vital_signs": {
+        "bp": "80/46",
+        "map": "57.33",
+        "hr": "48",
+        "rr": "59",
+        "spo2": "50"
+      },
+      "ews": false,
+      "dnr": false,
+      "alergy": false,
+      "fallrisk": false,
+      "progress_bar": [
+        {
+          "pump_device_serial_number": "DEMO-PUMP-50",
+          "medicine": "Furosemide (20 mg/20 ml)",
+          "dose_rate": 7.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 48,
+            "infused_amount": 2,
+            "amount_unit": "mL",
+            "progress_percentage": 96
+          }
+        }
+      ],
+      "list_alert": []
+    },
+    {
+      "medicalNo": "DEMO-0006",
+      "patient_name": "DAVID WILSON",
+      "gender": "male",
+      "age": 70,
+      "doctor_name": "DR. SAM RIVERA (DEMO)",
+      "service_unit_code": "ANN",
+      "service_unit_name": "ANNA",
+      "room_code": "ICU106",
+      "room_name": "ICU 106",
+      "bed": "ICU106-1",
+      "vital_signs": {
+        "bp": "80/46",
+        "map": "57.33",
+        "hr": "48",
+        "rr": "59",
+        "spo2": "50"
+      },
+      "ews": false,
+      "dnr": false,
+      "alergy": false,
+      "fallrisk": false,
+      "progress_bar": [
+        {
+          "pump_device_serial_number": "DEMO-PUMP-60",
+          "medicine": "Insulin (50 IU/50 ml)",
+          "dose_rate": 7.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 48,
+            "infused_amount": 2,
+            "amount_unit": "mL",
+            "progress_percentage": 96
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-61",
+          "medicine": "Dopamine (200 mg/50 ml)",
+          "dose_rate": 2,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 30,
+            "infused_amount": 20,
+            "amount_unit": "mL",
+            "progress_percentage": 60
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-62",
+          "medicine": "Norepinephrine (4 mg/50 ml)",
+          "dose_rate": 4.2,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 22,
+            "infused_amount": 28,
+            "amount_unit": "mL",
+            "progress_percentage": 44
+          }
+        },
+        {
+          "pump_device_serial_number": "DEMO-PUMP-63",
+          "medicine": "Fentanyl (500 mcg/50 ml)",
+          "dose_rate": 1.5,
+          "dose_rate_unit": "mL/h",
+          "infused_progress_bar": {
+            "remaining_volume": 40,
+            "infused_amount": 10,
+            "amount_unit": "mL",
+            "progress_percentage": 80
+          }
+        }
+      ],
+      "list_alert": []
+    }
+  ]
+}
