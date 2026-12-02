@@ -23,7 +23,7 @@ const Patient = ({ name, gender, age }) => {
         <div className="flex-nowrap items-center text-center">
           <img
             src={genderInfo.photo}
-            alt="Foto Pasien"
+            alt="Patient photo"
             className="xxl:size-[2.1rem] xl:size-[1.9rem] sm:size[2.2rem] mx-auto rounded-full"
           />
           <p className="whitespace-nowrap flex mt-1 font-bold mb-0 gap-1 xl:text-[0.6rem] xxl:text-[0.7rem] xxxl:text-[0.9rem] sm:text-[1.5rem] dark:text-white/50">

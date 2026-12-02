@@ -36,7 +36,7 @@ const Header = ({ local_variable, ThemeChanger }) => {
         <nav className="main-header !h-[3.75rem]" aria-label="Global">
           <div className="main-header-container ps-[0.725rem] pe-[1rem]">
             <h3 className="text-lg font-bold mt-4">
-              Smart Pump Monitoring Dashboard
+              Asclepius PMS Dashboard | Jacksonciek
             </h3>
             <div className="header-content-left">
               <div className="header-element">

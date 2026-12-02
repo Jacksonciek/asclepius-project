@@ -385,12 +385,14 @@ const Icumonitor = () => {
       const newAlerts = beds.map((bed) => ({
         bedCode: bed.bedCode,
         alertText: bed.alertText,
+        time: bed.alertText && bed.time ? new Date(bed.time).toLocaleTimeString("en-GB") : "",
       }));
       setAlertsData(newAlerts);
 
       const newTasks = beds.map((bed) => ({
         bedCode: bed.bedCode,
-        taskText: `Check ${bed.patient.name}'s infusion`,
+        task: `Check ${bed.patient.name}'s infusion`,
+        details: { date: "Hourly" },
       }));
       setTasksData(newTasks);
     }

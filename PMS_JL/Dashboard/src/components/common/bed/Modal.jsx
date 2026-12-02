@@ -122,7 +122,7 @@ const Modal = ({
                 <div className="flex gap-2 mb-2 items-center">
                   <img
                     src={genderInfo?.photo || Male}
-                    alt="Foto Pasien"
+                    alt="Patient photo"
                     className="rounded-full"
                   />
                   <div className="text-start font-medium">
@@ -158,7 +158,7 @@ const Modal = ({
                   <div className="text-start font-medium mb-2 mt-2">
                     <div className="flex flex-wrap">
                       <span className="text-gray-500 w-full sm:w-36">
-                        DPJP :
+                        Physician :
                       </span>
                       <span className="w-full sm:w-auto">
                        {physicianName}
@@ -174,13 +174,13 @@ const Modal = ({
                     </div>
                     <div className="flex flex-wrap">
                       <span className="text-gray-500 w-full sm:w-36">
-                        Ruang :
+                        Room :
                       </span>
                       <span className="w-full sm:w-auto">{room.name}</span>
                     </div>
                     <div className="flex flex-wrap">
                       <span className="text-gray-500 w-full sm:w-36">
-                        Tanggal MRS :
+                        Admission Date :
                       </span>
                       <span className="w-full sm:w-auto">
                         23 September 2024 13:03
@@ -188,13 +188,13 @@ const Modal = ({
                     </div>
                     <div className="flex flex-wrap">
                       <span className="text-gray-500 w-full sm:w-36">
-                        Pembayaran :
+                        Payer :
                       </span>
-                      <span className="w-full sm:w-auto">Prudential</span>
+                      <span className="w-full sm:w-auto">Private Insurance (demo)</span>
                     </div>
                     <div className="flex flex-wrap">
                       <span className="text-gray-500 w-full sm:w-36">
-                        Hak Kelas :
+                        Room Class :
                       </span>
                       <span className="w-full sm:w-auto">VIP</span>
                     </div>
