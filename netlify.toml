@@ -1,0 +1,15 @@
+# Static portfolio demo of Asclepius PMS Dashboard (no backend).
+[build]
+  base    = "PMS_JL/Dashboard"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NPM_FLAGS = "--legacy-peer-deps"
+
+# Client-side routing: deep links like /dashboards/smart-pump must load index.html
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
