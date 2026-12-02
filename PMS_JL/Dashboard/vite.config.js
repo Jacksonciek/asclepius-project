@@ -8,14 +8,14 @@ import path from 'path';
 export default defineConfig({
    plugins: [react()],
    server: {
-      https: {
+      https: fs.existsSync(path.resolve(__dirname, 'cert/server.key')) && {
          key: fs.readFileSync(path.resolve(__dirname, 'cert/server.key')),
          cert: fs.readFileSync(path.resolve(__dirname, 'cert/server.crt')),
       },
       http2: true,
       port: 3000, // vite's original: 5173
    },
-   base: '',
+   base: '/',
    build: {
       sourcemap: false,
    },
