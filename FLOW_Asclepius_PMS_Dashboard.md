@@ -1,6 +1,6 @@
 # Asclepius PMS Dashboard: Demo Flow
 
-**Live demo:** https://asclepius-pms-dashboard-jacksonciek.netlify.app
+**Live demo:** https://asclepius-pms-dashboard-jacksonciek.vercel.app
 **Author:** Jackson Lawrence (Jacksonciek)
 
 ## What it is
@@ -57,7 +57,7 @@ A step-by-step popup guides first-time visitors. It moves between pages, highlig
 ## Tech stack
 
 - **Original:** React (Vite + Tailwind, and Next.js for the wall display), framer-motion, Node.js Server-Sent Events servers, RabbitMQ, a .NET HL7 parser and publisher for B.Braun pumps, and Docker / docker-compose.
-- **Demo:** React + Vite static site with an in-browser event simulator, hosted on Netlify.
+- **Demo:** React + Vite static site with an in-browser event simulator, hosted on Vercel.
 
 ---
 © 2026 Jackson Lawrence. All rights reserved. Licensed for viewing only. No use without written permission.

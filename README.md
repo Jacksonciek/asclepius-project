@@ -5,7 +5,7 @@ Real-time infusion pump monitoring dashboards for hospital wards.
 > **This branch (`static-demo`) is a static portfolio demo.** It runs 100% in the browser: no backend, no API keys and no sign-up.
 > The original code, before any demo changes, is kept on the `before-demo` branch (the same as `master`).
 
-**Live demo:** https://asclepius-pms-dashboard-jacksonciek.netlify.app
+**Live demo:** https://asclepius-pms-dashboard-jacksonciek.vercel.app
 
 The usage flow and the guided tour are described in [FLOW_Asclepius_PMS_Dashboard.md](FLOW_Asclepius_PMS_Dashboard.md).
 
@@ -17,7 +17,7 @@ The usage flow and the guided tour are described in [FLOW_Asclepius_PMS_Dashboar
 | ICU Monitor | Vite + React (`PMS_JL/Dashboard`) | Same code; only the `EventSource` was replaced |
 | Smart Pump wall display | Next.js 15 app (`asclepius-dashboard`) | Same components, moved into the Vite app at `/dashboards/smart-pump` |
 | Auth | None in use (Firebase code was present but not routed) | None, so no demo login is needed |
-| Infra | Docker, docker-compose, RabbitMQ | Netlify static hosting |
+| Infra | Docker, docker-compose, RabbitMQ | Vercel static hosting (Netlify config also included) |
 
 **What is simulated:** infusion progress (ORU^R01), alarms (ORU^R40), infusion start/stop (ORU^R42), fluctuating vital signs, syringe replacement, and pump alarms triggered from the Demo panel. All patients and physicians are **fictional**.
 
@@ -34,7 +34,11 @@ npm run build && npx vite preview   # production build in dist/
 
 Routes: `/dashboards/icumonitor` (default) and `/dashboards/smart-pump`.
 
-## Deploy to Netlify
+## Deploy to Vercel (live)
+
+`PMS_JL/Dashboard/vercel.json` sets install, build, the `dist` output and an SPA rewrite. Import the repo in Vercel with **Root Directory = `PMS_JL/Dashboard`** and the `static-demo` branch. Alternatively, run `npx vercel deploy --prod` from that folder.
+
+## Deploy to Netlify (alternative)
 
 `netlify.toml` at the repo root already sets everything up: base `PMS_JL/Dashboard`, build `npm ci && npm run build`, publish `dist`, plus an SPA redirect so deep links work.
 Connect the repo in Netlify, choose the `static-demo` branch and deploy. Alternatively, from `PMS_JL/Dashboard`, run `npx netlify deploy --prod --dir dist` after a build.
